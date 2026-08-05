@@ -1,0 +1,10 @@
+[project]
+name = "tempconv-cli"
+version = "0.1.0"
+description = "CLI temperature converter with a dataclass model"
+readme = "README.md"
+authors = [{ name = "Gavin Wallace" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+tempconv = "src.tempconv:main"
